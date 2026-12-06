@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.nuxt/
+.output/
+
+# Environment and tooling
+.env*
+!.env.example
+.vercel/
+.playwright-mcp/
+
+# Generated CSS intermediates (only css/style.css is committed)
+css/style.comp.css
+css/style.prefix.css
+css/style.concat.css
+css/*.map
