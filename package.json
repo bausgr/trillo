@@ -9,7 +9,7 @@
     "start": "npm-run-all --parallel devserver watch:sass",
     "compile:sass": "sass sass/main.scss css/style.comp.css",
     "prefix:css": "postcss css/style.comp.css --use autoprefixer -o css/style.prefix.css",
-    "compress:css": "sass --style=compressed css/style.prefix.css css/style.css",
+    "compress:css": "sass --style=compressed --no-source-map css/style.prefix.css css/style.css",
     "build:css": "npm-run-all compile:sass prefix:css compress:css"
   },
   "author": "Jonas",

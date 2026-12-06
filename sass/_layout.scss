@@ -52,6 +52,11 @@
   background-color: #fff;
 
   flex: 1;
+
+  // Target of the skip link; not interactive, so no focus ring
+  &:focus {
+    outline: none;
+  }
 }
 
 .detail {

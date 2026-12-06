@@ -55,6 +55,15 @@
     border: none;
     background-color: var(--color-grey-light-2);
 
+    // Same width as the input's negative margin; at least 24px (WCAG 2.5.8)
+    width: max(3.25rem, 24px);
+    height: max(3.25rem, 24px);
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     &:focus-visible {
       outline: 2px solid var(--color-primary);
       outline-offset: 2px;
@@ -606,8 +615,9 @@
     top: -100%; // Move up the size of element
   }
 
-  // On hover, reverse background
-  &:hover {
+  // On hover or keyboard focus, reverse background
+  &:hover,
+  &:focus-visible {
     background-image: linear-gradient(
       to left,
       var(--color-primary),
@@ -615,13 +625,15 @@
     );
   }
 
-  // On hover, move existing span element down
-  &:hover &__visible {
+  // On hover or keyboard focus, move existing span element down
+  &:hover &__visible,
+  &:focus-visible &__visible {
     transform: translateY(100%);
   }
 
-  // On hover, move invisible span element down
-  &:hover &__invisible {
+  // On hover or keyboard focus, move invisible span element down
+  &:hover &__invisible,
+  &:focus-visible &__invisible {
     top: 0;
   }
 
