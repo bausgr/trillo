@@ -14,6 +14,7 @@
     <title>trillo &mdash; Your all-in-one booking app</title>
   </head>
   <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <div class="container">
       <header class="header">
         <img src="img/logo.png" alt="trillo logo" class="logo" />
@@ -57,67 +58,83 @@
       <div class="content">
         <div class="sidebar">
           <nav aria-label="Main">
-          <ul class="side-nav">
-            <li class="side-nav__item side-nav__item--active">
-              <a href="#" class="side-nav__link" aria-current="page">
-                <svg aria-hidden="true" focusable="false" class="side-nav__icon">
-                  <use href="img/sprite.svg#icon-home"></use>
-                </svg>
-                <span>Hotel</span>
-              </a>
-            </li>
-            <li class="side-nav__item">
-              <a href="#" class="side-nav__link">
-                <svg aria-hidden="true" focusable="false" class="side-nav__icon">
-                  <use href="img/sprite.svg#icon-aircraft-take-off"></use>
-                </svg>
-                <span>Flight</span>
-              </a>
-            </li>
-            <li class="side-nav__item">
-              <a href="#" class="side-nav__link">
-                <svg aria-hidden="true" focusable="false" class="side-nav__icon">
-                  <use href="img/sprite.svg#icon-key"></use>
-                </svg>
-                <span>Car rental</span>
-              </a>
-            </li>
-            <li class="side-nav__item">
-              <a href="#" class="side-nav__link">
-                <svg aria-hidden="true" focusable="false" class="side-nav__icon">
-                  <use href="img/sprite.svg#icon-map"></use>
-                </svg>
-                <span>Tours</span>
-              </a>
-            </li>
-          </ul>
+            <ul class="side-nav">
+              <li class="side-nav__item side-nav__item--active">
+                <a href="#main" class="side-nav__link" aria-current="page">
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    class="side-nav__icon"
+                  >
+                    <use href="img/sprite.svg#icon-home"></use>
+                  </svg>
+                  <span>Hotel</span>
+                </a>
+              </li>
+              <li class="side-nav__item">
+                <a href="#" class="side-nav__link">
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    class="side-nav__icon"
+                  >
+                    <use href="img/sprite.svg#icon-aircraft-take-off"></use>
+                  </svg>
+                  <span>Flight</span>
+                </a>
+              </li>
+              <li class="side-nav__item">
+                <a href="#" class="side-nav__link">
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    class="side-nav__icon"
+                  >
+                    <use href="img/sprite.svg#icon-key"></use>
+                  </svg>
+                  <span>Car rental</span>
+                </a>
+              </li>
+              <li class="side-nav__item">
+                <a href="#" class="side-nav__link">
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    class="side-nav__icon"
+                  >
+                    <use href="img/sprite.svg#icon-map"></use>
+                  </svg>
+                  <span>Tours</span>
+                </a>
+              </li>
+            </ul>
           </nav>
 
-          <footer class="legal">
+          <footer class="legal" role="contentinfo">
             &copy; 2026 by Chris Vasdaris. All rights reserved.
           </footer>
         </div>
 
-        <main class="hotel-view">
+        <main class="hotel-view" id="main" tabindex="-1">
           <div class="gallery">
             <figure class="gallery__item">
               <img
                 src="img/hotel-1.jpg"
-                alt="Photo of hotel 1"
+                alt="Hotel pool and colonnade lit up at night under palm trees"
                 class="gallery__photo"
               />
             </figure>
             <figure class="gallery__item">
               <img
                 src="img/hotel-2.jpg"
-                alt="Photo of hotel 2"
+                alt="Large daytime hotel pool with sun loungers and white umbrellas"
                 class="gallery__photo"
               />
             </figure>
             <figure class="gallery__item">
               <img
                 src="img/hotel-3.jpg"
-                alt="Photo of hotel 3"
+                alt="Whitewashed hotel terrace overlooking the sea and cliffs at sunset"
                 class="gallery__photo"
               />
             </figure>
@@ -154,7 +171,10 @@
             </div>
 
             <div class="overview__rating">
-              <div class="overview__rating-average">8.6</div>
+              <div class="overview__rating-average">
+                <span class="visually-hidden">Rating:</span> 8.6
+                <span class="visually-hidden">out of 10</span>
+              </div>
               <div class="overview__rating-count">429 votes</div>
             </div>
           </div>
@@ -188,22 +208,22 @@
                 <div class="recommend__friends">
                   <img
                     src="img/user-3.jpg"
-                    alt="Friend 1"
+                    alt=""
                     class="recommend__photo"
                   />
                   <img
                     src="img/user-4.jpg"
-                    alt="Friend 2"
+                    alt=""
                     class="recommend__photo"
                   />
                   <img
                     src="img/user-5.jpg"
-                    alt="Friend 3"
+                    alt=""
                     class="recommend__photo"
                   />
                   <img
                     src="img/user-6.jpg"
-                    alt="Friend 4"
+                    alt=""
                     class="recommend__photo"
                   />
                 </div>
@@ -226,7 +246,10 @@
                     <p class="review__user-name">Nick Smith</p>
                     <p class="review__user-date">Feb 23rd, 2017</p>
                   </div>
-                  <div class="review__rating">7.8</div>
+                  <div class="review__rating">
+                    <span class="visually-hidden">Rating:</span> 7.8
+                    <span class="visually-hidden">out of 10</span>
+                  </div>
                 </figcaption>
               </figure>
 
@@ -245,7 +268,10 @@
                     <p class="review__user-name">Mary Thomas</p>
                     <p class="review__user-date">Sept 13th, 2017</p>
                   </div>
-                  <div class="review__rating">9.3</div>
+                  <div class="review__rating">
+                    <span class="visually-hidden">Rating:</span> 9.3
+                    <span class="visually-hidden">out of 10</span>
+                  </div>
                 </figcaption>
               </figure>
 
@@ -255,10 +281,10 @@
             </div>
           </div>
           <div class="cta">
-            <h2 class="cta__book-now">
+            <h2 class="cta__book-now" id="cta-heading">
               Good news! We have 4 free rooms for your selected dates!
             </h2>
-            <button type="button" class="btn">
+            <button type="button" class="btn" aria-describedby="cta-heading">
               <span class="btn__visible">Book now</span>
               <span class="btn__invisible" aria-hidden="true"
                 >Only 4 rooms left</span

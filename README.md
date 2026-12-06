@@ -41,3 +41,7 @@ Edit files in `sass/`, never in `css/`. Run `npm run build:css` before publishin
 - Colors are CSS custom properties in `sass/_base.scss`. The primary color and grey text colors are tuned to meet WCAG AA contrast.
 - Breakpoints are Sass variables in `sass/_base.scss`, used desktop-first.
 - `html` uses `font-size: 62.5%` (1rem = 10px) and drops to 50% on screens up to 1100px wide.
+
+## Mock-up limits
+
+This is a static mock-up with a single page. Most links (`href="#"`) and buttons (location, "Show all", "Book now", search) are placeholders and do nothing yet. Only the "Hotel" side-nav link and the skip link point at real in-page targets.
