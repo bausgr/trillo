@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Trillo is a static, single-page hotel-booking UI (a course project: one `index.html`, Sass, no JavaScript, no backend). It is plain HTML + Sass, so the global defaults for TypeScript, Vue/Nuxt, Prisma and Vitest do not apply here. It is a git repository (remote: private GitHub repo `trillo`). Only `css/style.css` is tracked in `css/`; the build intermediates are gitignored.
+Trillo is a static, single-page hotel-booking UI (a course project: one `index.html`, Sass, no JavaScript, no backend). It is plain HTML + Sass, so the global defaults for TypeScript, Vue/Nuxt, Prisma and Vitest do not apply here. It is a git repository (remote: public GitHub repo `bausgr/trillo`, deployed to Vercel from `main`). Only `css/style.css` is tracked in `css/`; the build intermediates are gitignored.
 
 ## Commands
 
